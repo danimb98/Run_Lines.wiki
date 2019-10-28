@@ -1,1 +1,1 @@
-![First](/home/estudiant/Escriptori/Line_Runner_1.png)
+![](Line_Runner_1.png)
