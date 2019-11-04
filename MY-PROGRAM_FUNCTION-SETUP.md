@@ -1,14 +1,29 @@
 function setup() {
-  
-     createCanvas(400, 400);   > This creates a square of 400 x 400.
-  
-     angleMode(DEGREES);       > This changes the line degrees.
-  
-     frameRate(10);            > This modifies the speeds at which the lines are created.
-  
-     colorMode(HSB);           > With this we set the colors.            
+
+My program
+
+Within the function setup initializing a variable in addition to a CreateCanvas of 400 x 400, then we create a lines that appear with a frameRate of (10), finally we create an angleMode in DEGREES.
+   
+`createCanvas(400, 400);`   
+    
+`angleMode(DEGREES);` 
+    
+`frameRate(10);` 
      
-     c = random(0,360);        > This sets the range of colors.
+`colorMode(HSB);`
+    
+`c = random(0,360);`
+
+ Then I put the color Mode (HSB) with a random so that each time the program starts, it changes the lines of different colors. And in the function draw I create an if and an else to change the compositions of the lines. 
+
+`if(angle>360){`
+    `angle = 0;`
   
-     print(c);                 > This shows the color code if we want a specific color.
-}
+    
+
+   
+  
+    
+  
+           
+  
