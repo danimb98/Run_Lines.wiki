@@ -37,3 +37,7 @@ Within the function setup initializing a variable in addition to a CreateCanvas 
 `rect(0,0,50,10);`
 
 ## PROGRAM IMAGES 
+![First Capture](https://github.com/danimb98/Run_Lines/blob/master/Line_Runner_1.png)
+
+
+
